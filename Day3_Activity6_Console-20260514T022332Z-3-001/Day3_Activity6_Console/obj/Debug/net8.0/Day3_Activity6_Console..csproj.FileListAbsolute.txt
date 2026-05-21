@@ -1,0 +1,14 @@
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\bin\Debug\net8.0\Day3_Activity6_Console..exe
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\bin\Debug\net8.0\Day3_Activity6_Console..deps.json
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\bin\Debug\net8.0\Day3_Activity6_Console..runtimeconfig.json
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\bin\Debug\net8.0\Day3_Activity6_Console..dll
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\bin\Debug\net8.0\Day3_Activity6_Console..pdb
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..AssemblyInfoInputs.cache
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..AssemblyInfo.cs
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..csproj.CoreCompileInputs.cache
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..dll
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\refint\Day3_Activity6_Console..dll
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..pdb
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\Day3_Activity6_Console..genruntimeconfig.cache
+C:\Users\saran\OneDrive\Desktop\ViratMission\c#\Day3\Day3_Activity6_Console\obj\Debug\net8.0\ref\Day3_Activity6_Console..dll
